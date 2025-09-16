@@ -1,0 +1,21 @@
+# Ollama and embedding model configurations
+model_config:
+  ollama_model: "llama2"  # or your preferred Ollama model
+  ollama_url: "http://localhost:11434"
+  embedding_model: "all-MiniLM-L6-v2"  # SentenceTransformers model
+
+# Log processing configurations
+log_config:
+  log_directory: "../data/logs"
+  chunk_size: 1000  # characters per chunk
+  overlap: 100  # overlap between chunks
+
+# Embedding storage
+embedding_config:
+  storage_directory: "../data/embeddings"
+  batch_size: 32
+
+# Streamlit interface settings
+ui_config:
+  page_title: "Log Analysis Chatbot"
+  max_history: 10  # number of chat messages to display
